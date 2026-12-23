@@ -1,0 +1,1 @@
+import{Tr as e}from"./silnik-CxsNtCmR.js";var t=[`Podkowa`,`Podkowy`,`Podków`],n=new Intl.NumberFormat(`pl-PL`,{maximumFractionDigits:0});function r(e){return n.format(Math.round(e))}function i(n){return e(n,t)}function a(e){return`${r(e)} ${i(e)}`}export{a as n,i as r,r as t};
