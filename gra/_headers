@@ -7,5 +7,3 @@
   Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
 /sw.js
   Cache-Control: no-cache
-/assets/*
-  Cache-Control: public, max-age=31536000, immutable
