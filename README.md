@@ -18,6 +18,6 @@ Gra po polsku o prowadzeniu własnej stajni, na telefon i komputer. Prowadzisz p
 
 ## Co jest w tym repozytorium
 
-Folder `gra` to gotowa gra w wersji 4.0.1. Otwarcie pliku `index.html` z dysku nie zadziała, bo gra potrzebuje adresu internetowego.
+Folder `gra` to gotowa gra w wersji 4.0.2. Otwarcie pliku `index.html` z dysku nie zadziała, bo gra potrzebuje adresu internetowego.
 
 Licencje bibliotek i czcionek: [`gra/licencje.txt`](gra/licencje.txt). Sama gra: wszystkie prawa zastrzeżone.
